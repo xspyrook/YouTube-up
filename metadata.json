@@ -1,0 +1,6 @@
+{
+  "name": "Hala Live",
+  "description": "AI-powered floating live translator for video, speech, and on-screen captions in Arabic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

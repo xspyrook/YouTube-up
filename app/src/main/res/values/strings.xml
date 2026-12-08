@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Hala Live</string>
+    <string name="accessibility_service_description">يلتقط خدمة هلا للترجمة الفورية نصوص الترجمات التلقائية الظاهرة في مشغلات الفيديو مثل YouTube وFacebook فقط لترجمتها إلى العربية فورياً دون جمع أي كلمات مرور أو حقول إدخال حساسة.</string>
+    <string name="notification_channel_name">خدمة الترجمة العائمة</string>
+    <string name="notification_channel_description">إشعار تشغيل الترجمة الفورية فوق التطبيقات الأخرى</string>
+    <string name="notification_title_active">هلا لايف — الترجمة الفورية نشطة</string>
+    <string name="notification_title_paused">هلا لايف — الترجمة متوقفة مؤقتاً</string>
+    <string name="notification_action_toggle_overlay">إظهار / إخفاء</string>
+    <string name="notification_action_pause_resume">إيقاف / استئناف</string>
+    <string name="notification_action_stop">إغلاق</string>
+    <string name="overlay_content_description_drag">اسحب لتحريك شريط الترجمة العائم</string>
+    <string name="overlay_content_description_resize">اسحب لتغيير حجم شريط الترجمة</string>
+</resources>
